@@ -1,4 +1,3 @@
-# Was für Features wollen wir umsetzen?
 * Aufgaben
    * erstellen
    * bearbeiten
